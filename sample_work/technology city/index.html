@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>شهر تکنولوژی</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/LOGO Fazel.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex justify-content-between align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex without-margin">
+        <h1 class="sitename">شهر تکنولوژی</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">خانه</a></li>
+          <li><a href="#about">درباره ما</a></li>
+          <li><a href="#portfolio">نمونه کارها</a></li>
+          <li><a href="#team">تیم ما</a></li>
+          <li class="dropdown"><a href="#"><span>منو</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+        <ul>
+              <li><a href="#">زیر منو 1</a></li>
+              <li class="dropdown"><a href="#"><span>زیر منو عمیق</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">زیر منو عمیق 1</a></li>
+                  <li><a href="#">زیر منو عمیق 2</a></li>
+                  <li><a href="#">زیر منو عمیق 3</a></li>
+                  <li><a href="#">زیر منو عمیق 4</a></li>
+                  <li><a href="#">زیر منو عمیق 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">زیر منو 2</a></li>
+              <li><a href="#">زیر منو 3</a></li>
+              <li><a href="#">زیر منو 4</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">تماس با ما</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="#about">شروع کنید</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center" data-aos="zoom-out">
+            <h1>راه‌حل‌های بهتر برای کسب و کار شما</h1>
+            <p>ما تیمی با استعداد هستیم که روی فناوری دیجیتال کار میکنیم(وب و اینترنت اشیا)</p>
+            <div class="d-flex">
+              <a href="#about" class="btn-get-started">شروع کنید</a>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="200">
+            <img src="assets/img/hero-img.png" class="img-fluid animated" alt="">
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+    <!-- Clients Section -->
+    <section id="clients" class="clients section light-background">
+
+      <div class="container" data-aos="zoom-in">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 5,
+                  "spaceBetween": 120
+                },
+                "1200": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="assets/img/clients/client-1.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-2.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-3.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-4.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-5.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-6.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-7.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-8.png" class="img-fluid" alt=""></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>درباره ما</h2>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+            <p>
+              ما در "شهر تکنولوژی" به دنبال ارائه راهکارهای نوآورانه برای اینترنت اشیاء هستیم.
+            </p>
+            <ul>
+              <li><i class="bi bi-check2-circle"></i> <span>پروژه‌های متنوعی در حوزه اینترنت اشیاء انجام داده‌ایم.</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>تیم ما از متخصصان مجرب تشکیل شده است.</span></li>
+              <li><i class="bi bi-check2-circle"></i> <span>هدف ما ارتقاء کیفیت زندگی با فناوری‌های نوین است.</span></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <p>ما به دنبال پیشرفت مستمر در صنعت اینترنت اشیاء هستیم و تمام تلاش خود را برای ارائه بهترین خدمات به مشتریان به کار می‌بندیم. </p>
+            <a href="#" class="read-more"><span>بیشتر بخوانید</span><i class="bi bi-arrow-right"></i></a>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="section why-us light-background" data-builder="section">
+
+      <div class="container-fluid">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-7 d-flex flex-column justify-content-center order-2 order-lg-1">
+
+            <div class="content px-xl-5" data-aos="fade-up" data-aos-delay="100">
+              <h3><span>چرا "شهر تکنولوژی"؟ </span><strong>ما به شما راه‌حل‌های نوین ارائه می‌دهیم</strong></h3>
+              <p>
+                ما به دنبال ایجاد ارتباطی عمیق بین فناوری و زندگی روزمره هستیم. ما به شما کمک می‌کنیم تا از فناوری به بهترین شکل ممکن استفاده کنید.
+              </p>
+            </div>
+
+            <div class="faq-container px-xl-5" data-aos="fade-up" data-aos-delay="200">
+
+              <div class="faq-item faq-active">
+                <h3><span>01</span> چرا باید "شهر تکنولوژی" را انتخاب کنم؟</h3>
+                <div class="faq-content">
+                  <p>ما تجربه و تخصص لازم را داریم تا بهترین خدمات را در زمینه اینترنت اشیاء ارائه دهیم. تیم ما متعهد به ارائه بالاترین کیفیت خدمات است.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span>02</span> آیا "شهر تکنولوژی" خدمات پس از فروش دارد؟</h3>
+                <div class="faq-content">
+                  <p>بله، ما خدمات پس از فروش کامل و پشتیبانی فنی را به مشتریان خود ارائه می‌دهیم. ما در کنار شما هستیم تا از خدمات ما به بهترین شکل استفاده کنید.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3><span>03</span> چه نوع پروژه‌هایی را انجام می‌دهید؟</h3>
+                <div class="faq-content">
+                  <p>ما در "شهر تکنولوژی" پروژه‌های مختلفی را در زمینه اینترنت اشیاء انجام می‌دهیم، از جمله هوشمندسازی ساختمان‌ها، سیستم‌های نظارت و کنترل و غیره.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div>
+
+          <div class="col-lg-5 order-1 order-lg-2 why-us-img">
+            <img src="assets/img/why-us.png" class="img-fluid" alt="" data-aos="zoom-in" data-aos-delay="100">
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>نمونه کار</h2>
+        <p>ما به شما بهترین پروژه‌ها و نمونه کارها را ارائه می‌دهیم.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">همه</li>
+            <li data-filter=".filter-app">برنامه‌ها</li>
+            <li data-filter=".filter-product">محصولات</li>
+            <li data-filter=".filter-branding">برندینگ</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-1.jpg positionUN" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>برنامه 1</h4>
+                <p>توضیحاتی درباره برنامه 1</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-1.jpg" title="برنامه 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-2.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>محصول 1</h4>
+                <p>توضیحاتی درباره محصول 1</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-2.jpg" title="محصول 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-3.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>برندینگ 1</h4>
+                <p>توضیحاتی درباره برندینگ 1</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-3.jpg" title="برندینگ 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-4.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>برنامه 2</h4>
+                <p>توضیحاتی درباره برنامه 2</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-4.jpg" title="برنامه 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-5.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>محصول 2</h4>
+                <p>توضیحاتی درباره محصول 2</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-5.jpg" title="محصول 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-6.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>برندینگ 2</h4>
+                <p>توضیحاتی درباره برندینگ 2</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-6.jpg" title="برندینگ 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-7.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>برنامه 3</h4>
+                <p>توضیحاتی درباره برنامه 3</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-7.jpg" title="برنامه 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-8.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>محصول 3</h4>
+                <p>توضیحاتی درباره محصول 3</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-8.jpg" title="محصول 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="assets/img/masonry-portfolio/masonry-portfolio-9.jpg" class="img-fluid" alt="">
+              <div class="portfolio-info">
+                <h4>برندینگ 3</h4>
+                <p>توضیحاتی درباره برندینگ 3</p>
+                <a href="assets/img/masonry-portfolio/masonry-portfolio-9.jpg" title="برندینگ 3" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="portfolio-details.html" title="جزئیات بیشتر" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>تیم</h2>
+        <p>ما بهترین افراد را برای ارائه خدمات با کیفیت گرد هم آورده‌ایم.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/team/team-1.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>والتر وایت</h4>
+                <span>مدیر عامل</span>
+                <p>توضیحات درباره والتر وایت و دستاوردهای او در صنعت.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/team/team-2.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>سارا جانسون</h4>
+                <span>مدیر محصول</span>
+                <p>توضیحات درباره سارا جانسون و تجربیات او در مدیریت محصول.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/team/team-3.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>ویلیام اندرسون</h4>
+                <span>مدیر فناوری اطلاعات</span>
+                <p>توضیحات درباره ویلیام اندرسون و تجربیات او در زمینه فناوری.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/team/team-4.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>آماندا جپسون</h4>
+                <span>حسابدار</span>
+                <p>توضیحات درباره آماندا جپسون و وظایف او در حسابداری.</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Team Section -->
+  </main>
+  <footer id="footer" class="footer">
+
+    <div id="contact" class="footer-newsletter">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-6">
+            <h4>رفتن به سایت سازنده</h4>
+            <p>به سایت سازنده بروید!</p>
+              <div class="newsletter-form">
+                <a href="https://fazelzare.liara.run/" style="padding: 10px; background-color: rgba(2, 2, 201, 0.747); color: white; border-radius: 18px; justify-items: center;">صفحه سازنده</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="d-flex align-items-center">
+            <span class="sitename">شهر تکنولوژی</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>خیابان آدام ۱۰۸</p>
+            <p>نیویورک، NY ۵۳۵۰۲۲</p>
+            <p class="mt-3"><strong>تلفن:</strong> <span>+1 5589 55488 55</span></p>
+            <p><strong>ایمیل:</strong> <span>info@example.com</span></p>
+          </div>
+        </div>
+  
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>لینک‌های مفید</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">خانه</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">درباره ما</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">خدمات</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">شرایط خدمات</a></li>
+          </ul>
+        </div>
+  
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>خدمات ما</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">برد های الکترونیکی</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">توسعه نرم افزار اختصاصی </a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">طراحی برد الکترونیکی</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#">بازاریابی</a></li>
+          </ul>
+        </div>
+  
+        <div class="col-lg-4 col-md-12">
+          <h4>ما را دنبال کنید</h4>
+          <div class="social-links d-flex">
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  
+    <div class="container copyright text-center mt-4">
+      <div class="credits">
+        طراحی شده توسط <a href="https://fazelzare.liara.run/">فاضل زارع</a>
+      </div>
+    </div>
+  
+  </footer>
+  
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  
+  <!-- Preloader -->
+  <div id="preloader"></div>
+  
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  
+  </body>
+  
+  </html>
+  
